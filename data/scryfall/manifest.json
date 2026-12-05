@@ -1,16 +1,16 @@
 {
   "status": "ready",
   "source": "Scryfall all_cards bulk data",
-  "updated_at": "2026-12-04T04:26:21Z",
-  "scryfall_updated_at": "2026-12-03T22:24:11.299+00:00",
-  "card_count": 117618,
-  "compressed_bytes": 14179533,
+  "updated_at": "2026-12-05T12:04:54Z",
+  "scryfall_updated_at": "2026-12-05T10:23:05.265+00:00",
+  "card_count": 117619,
+  "compressed_bytes": 14179844,
   "shards": [
     {
       "file": "cards-A_C-001.json.gz",
       "bucket": "A-C",
       "count": 5000,
-      "bytes": 609738
+      "bytes": 609740
     },
     {
       "file": "cards-A_C-002.json.gz",
@@ -52,7 +52,7 @@
       "file": "cards-D_F-003.json.gz",
       "bucket": "D-F",
       "count": 5000,
-      "bytes": 578911
+      "bytes": 578919
     },
     {
       "file": "cards-D_F-004.json.gz",
@@ -94,13 +94,13 @@
       "file": "cards-M_O-001.json.gz",
       "bucket": "M-O",
       "count": 5000,
-      "bytes": 626554
+      "bytes": 626553
     },
     {
       "file": "cards-M_O-002.json.gz",
       "bucket": "M-O",
       "count": 5000,
-      "bytes": 555114
+      "bytes": 555115
     },
     {
       "file": "cards-M_O-003.json.gz",
@@ -112,7 +112,7 @@
       "file": "cards-P_R-001.json.gz",
       "bucket": "P-R",
       "count": 5000,
-      "bytes": 562273
+      "bytes": 562275
     },
     {
       "file": "cards-P_R-002.json.gz",
@@ -136,31 +136,31 @@
       "file": "cards-S_U-002.json.gz",
       "bucket": "S-U",
       "count": 5000,
-      "bytes": 614105
+      "bytes": 614118
     },
     {
       "file": "cards-S_U-003.json.gz",
       "bucket": "S-U",
       "count": 5000,
-      "bytes": 569626
+      "bytes": 569794
     },
     {
       "file": "cards-S_U-004.json.gz",
       "bucket": "S-U",
       "count": 5000,
-      "bytes": 604542
+      "bytes": 604548
     },
     {
       "file": "cards-S_U-005.json.gz",
       "bucket": "S-U",
       "count": 5000,
-      "bytes": 617906
+      "bytes": 617702
     },
     {
       "file": "cards-S_U-006.json.gz",
       "bucket": "S-U",
-      "count": 805,
-      "bytes": 98141
+      "count": 806,
+      "bytes": 98457
     },
     {
       "file": "cards-V_Z-001.json.gz",
