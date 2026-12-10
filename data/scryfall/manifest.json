@@ -1,10 +1,10 @@
 {
   "status": "ready",
   "source": "Scryfall all_cards bulk data",
-  "updated_at": "2026-12-09T16:54:42Z",
-  "scryfall_updated_at": "2026-12-09T10:24:03.721+00:00",
+  "updated_at": "2026-12-10T18:24:06Z",
+  "scryfall_updated_at": "2026-12-10T10:24:22.199+00:00",
   "card_count": 117625,
-  "compressed_bytes": 14181000,
+  "compressed_bytes": 14180952,
   "shards": [
     {
       "file": "cards-A_C-001.json.gz",
@@ -22,7 +22,7 @@
       "file": "cards-A_C-003.json.gz",
       "bucket": "A-C",
       "count": 5000,
-      "bytes": 619714
+      "bytes": 619721
     },
     {
       "file": "cards-A_C-004.json.gz",
@@ -46,7 +46,7 @@
       "file": "cards-D_F-002.json.gz",
       "bucket": "D-F",
       "count": 5000,
-      "bytes": 609578
+      "bytes": 609577
     },
     {
       "file": "cards-D_F-003.json.gz",
@@ -70,7 +70,7 @@
       "file": "cards-G_I-002.json.gz",
       "bucket": "G-I",
       "count": 5000,
-      "bytes": 631648
+      "bytes": 631651
     },
     {
       "file": "cards-G_I-003.json.gz",
@@ -112,7 +112,7 @@
       "file": "cards-P_R-001.json.gz",
       "bucket": "P-R",
       "count": 5000,
-      "bytes": 562378
+      "bytes": 562380
     },
     {
       "file": "cards-P_R-002.json.gz",
@@ -148,13 +148,13 @@
       "file": "cards-S_U-004.json.gz",
       "bucket": "S-U",
       "count": 5000,
-      "bytes": 604554
+      "bytes": 604548
     },
     {
       "file": "cards-S_U-005.json.gz",
       "bucket": "S-U",
       "count": 5000,
-      "bytes": 617543
+      "bytes": 617547
     },
     {
       "file": "cards-S_U-006.json.gz",
@@ -171,8 +171,8 @@
     {
       "file": "cards-V_Z-002.json.gz",
       "bucket": "V-Z",
-      "count": 3120,
-      "bytes": 376796
+      "count": 3121,
+      "bytes": 377113
     },
     {
       "file": "cards-0_9-001.json.gz",
@@ -183,8 +183,8 @@
     {
       "file": "cards-other-001.json.gz",
       "bucket": "other",
-      "count": 47,
-      "bytes": 7382
+      "count": 46,
+      "bytes": 7008
     }
   ],
   "notes": "English-language (lang=en) printings only. Individual printings are retained so ManaBox collection entries can be matched by exact Scryfall ID. Files are split into small 5,000-card shards for mobile browser compatibility. Card images are hosted by Scryfall."
