@@ -1,10 +1,10 @@
 {
   "status": "ready",
   "source": "Scryfall all_cards bulk data",
-  "updated_at": "2026-12-16T14:29:58Z",
-  "scryfall_updated_at": "2026-12-16T10:23:26.358+00:00",
+  "updated_at": "2026-12-17T09:57:57Z",
+  "scryfall_updated_at": "2026-12-16T22:24:13.971+00:00",
   "card_count": 117646,
-  "compressed_bytes": 14183639,
+  "compressed_bytes": 14183640,
   "shards": [
     {
       "file": "cards-A_C-001.json.gz",
@@ -22,7 +22,7 @@
       "file": "cards-A_C-003.json.gz",
       "bucket": "A-C",
       "count": 5000,
-      "bytes": 619820
+      "bytes": 619821
     },
     {
       "file": "cards-A_C-004.json.gz",
