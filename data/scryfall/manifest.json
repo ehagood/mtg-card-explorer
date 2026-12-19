@@ -1,16 +1,16 @@
 {
   "status": "ready",
   "source": "Scryfall all_cards bulk data",
-  "updated_at": "2026-12-18T09:44:00Z",
-  "scryfall_updated_at": "2026-12-17T22:19:23.060+00:00",
-  "card_count": 117646,
-  "compressed_bytes": 14183646,
+  "updated_at": "2026-12-19T09:19:36Z",
+  "scryfall_updated_at": "2026-12-18T22:23:30.800+00:00",
+  "card_count": 117647,
+  "compressed_bytes": 14183711,
   "shards": [
     {
       "file": "cards-A_C-001.json.gz",
       "bucket": "A-C",
       "count": 5000,
-      "bytes": 609746
+      "bytes": 609748
     },
     {
       "file": "cards-A_C-002.json.gz",
@@ -22,13 +22,13 @@
       "file": "cards-A_C-003.json.gz",
       "bucket": "A-C",
       "count": 5000,
-      "bytes": 619821
+      "bytes": 619820
     },
     {
       "file": "cards-A_C-004.json.gz",
       "bucket": "A-C",
       "count": 5000,
-      "bytes": 598975
+      "bytes": 598977
     },
     {
       "file": "cards-A_C-005.json.gz",
@@ -40,7 +40,7 @@
       "file": "cards-D_F-001.json.gz",
       "bucket": "D-F",
       "count": 5000,
-      "bytes": 602469
+      "bytes": 602467
     },
     {
       "file": "cards-D_F-002.json.gz",
@@ -70,13 +70,13 @@
       "file": "cards-G_I-002.json.gz",
       "bucket": "G-I",
       "count": 5000,
-      "bytes": 631725
+      "bytes": 631724
     },
     {
       "file": "cards-G_I-003.json.gz",
       "bucket": "G-I",
-      "count": 3452,
-      "bytes": 381283
+      "count": 3453,
+      "bytes": 381335
     },
     {
       "file": "cards-J_L-001.json.gz",
@@ -100,7 +100,7 @@
       "file": "cards-M_O-002.json.gz",
       "bucket": "M-O",
       "count": 5000,
-      "bytes": 555134
+      "bytes": 555142
     },
     {
       "file": "cards-M_O-003.json.gz",
@@ -112,13 +112,13 @@
       "file": "cards-P_R-001.json.gz",
       "bucket": "P-R",
       "count": 5000,
-      "bytes": 562405
+      "bytes": 562406
     },
     {
       "file": "cards-P_R-002.json.gz",
       "bucket": "P-R",
       "count": 5000,
-      "bytes": 622189
+      "bytes": 622190
     },
     {
       "file": "cards-P_R-003.json.gz",
@@ -136,13 +136,13 @@
       "file": "cards-S_U-002.json.gz",
       "bucket": "S-U",
       "count": 5000,
-      "bytes": 614115
+      "bytes": 614116
     },
     {
       "file": "cards-S_U-003.json.gz",
       "bucket": "S-U",
       "count": 5000,
-      "bytes": 570074
+      "bytes": 570073
     },
     {
       "file": "cards-S_U-004.json.gz",
@@ -172,7 +172,7 @@
       "file": "cards-V_Z-002.json.gz",
       "bucket": "V-Z",
       "count": 3123,
-      "bytes": 377288
+      "bytes": 377291
     },
     {
       "file": "cards-0_9-001.json.gz",
