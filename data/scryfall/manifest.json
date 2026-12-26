@@ -1,8 +1,8 @@
 {
   "status": "ready",
   "source": "Scryfall all_cards bulk data",
-  "updated_at": "2026-12-25T10:41:43Z",
-  "scryfall_updated_at": "2026-12-25T10:22:49.441+00:00",
+  "updated_at": "2026-12-26T10:09:36Z",
+  "scryfall_updated_at": "2026-12-25T22:22:50.305+00:00",
   "card_count": 117656,
   "compressed_bytes": 14184559,
   "shards": [
